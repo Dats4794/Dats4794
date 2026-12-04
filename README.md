@@ -14,7 +14,7 @@
 <a href="mailto:DatsBusiness4794@gmail.com">
 <img src="https://img.shields.io/badge/DatsBusiness4794%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" />
 </a>
-<a href="https://wa.me/63927403188">
+<a href="https://wa.me/639274031889">
 <img src="https://img.shields.io/badge/WhatsApp_%2F_Viber_%2B63927403188-065F46?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp / Viber" />
 </a>
 <a href="https://github.com/Dats4794?tab=repositories">
